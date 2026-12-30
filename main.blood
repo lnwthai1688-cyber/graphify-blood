@@ -1,0 +1,7 @@
+namespace graphify_blood
+pub fn main() needs { std.sys.Stdio, std.sys.Env } fails { std.sys.IoError } {
+    let a = std.os.args()
+    let input = if a.len() > 0 { a[0] } else { "demo" }
+    std.sys.Stdio.write_out("graphify-blood: ${input}\n")?
+}
+test "smoke" { assert "graphify".len() > 0 }
